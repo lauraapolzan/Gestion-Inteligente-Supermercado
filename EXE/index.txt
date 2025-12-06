@@ -1,0 +1,4 @@
+JUnit.sh: Executable dels JUnits per linux i macOS
+Domini: Directori on es guardaran els executables de les classes que es troben al directori FONTS/Domini
+Drivers: Directori on es guardaran els executables de les classes que es troben al directori FONTS/Drivers
+JUnit: Directori on es guardaran els executables de les classes que es troben al directroi FONTS/JUnit
